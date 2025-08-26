@@ -79,7 +79,7 @@ This guide walks you through setting up an MQTT broker on an EC2 Windows Server 
   net stop mosquitto
   net start mosquitto
   ```
-* Open PowerShell and run:
+* Open **new** PowerShell and run:
 
   ```sh
   cd "C:\Program Files\mosquitto"
